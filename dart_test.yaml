@@ -1,0 +1,3 @@
+tags:
+  security_red:
+    description: ADR-010 security suite written BEFORE implementation. Expected RED until the named stage lands. Run with -t security_red.
